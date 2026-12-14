@@ -1,0 +1,6 @@
+{
+  "name": "Nova Cosmic",
+  "description": "Mobile finance and due-tracking app for managing receivables, squad payments, remaining dues, and transaction proof images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
